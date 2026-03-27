@@ -1,0 +1,12 @@
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\bin\Debug\Examen rapido p2.exe.config
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\bin\Debug\Examen rapido p2.exe
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\bin\Debug\Examen rapido p2.pdb
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\bin\Debug\Examen rapido p2.xml
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\obj\Debug\Examen rapido p2.vbprojAssemblyReference.cache
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\obj\Debug\Examen_rapido_p2.Form1.resources
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\obj\Debug\Examen_rapido_p2.Resources.resources
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\obj\Debug\Examen rapido p2.vbproj.GenerateResource.cache
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\obj\Debug\Examen rapido p2.vbproj.CoreCompileInputs.cache
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\obj\Debug\Examen rapido p2.exe
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\obj\Debug\Examen rapido p2.xml
+C:\ARMANDO - 24567\Examen rapido p2\Examen rapido p2\obj\Debug\Examen rapido p2.pdb
